@@ -1,0 +1,34 @@
+#loader {
+  border: 16px solid #f3f3f3; /* Light grey */
+  border-top: 16px solid #3498db; /* Blue */
+  border-radius: 50%;
+  width: 120px;
+  height: 120px;
+  animation: spin 2s linear infinite;
+}
+
+@keyframes spin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+li{
+    width: 25%;
+    padding: 10px;
+    padding-left: 20px;
+    margin-left: 10px;
+}
+li:nth-child(odd) {
+  background-color: rgb(158, 247, 255);
+  color: rgb(0, 0, 0);
+}
+li:nth-child(even) {
+  background-color: rgb(255, 210, 229);
+  color: rgb(0, 0, 0);
+}
+li::marker {
+  content: "👉🏻 ";
+}
