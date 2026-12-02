@@ -1,0 +1,46 @@
+#alue{
+    margin: 0 auto;
+    width: 700px;
+    border: 2px black solid;
+    background-color: bisque;
+}
+h1{
+    margin-top: 1rem;
+    text-align: center;
+}
+#lomake{
+    margin: 20px;
+    padding: 15px;
+    display: grid;
+}
+label{
+    margin: 6px 0px;    
+    font-weight: 700;
+}
+input[type="text"], input[type="password"]{
+      display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  max-width: 200px;
+}
+p{
+    margin: 6px 10px;
+    padding: 0px 10px;
+}
+input[type="checkbox"]
+{
+    display: inline-block;
+
+}
+select{
+    max-width: 200px;
+}
+#painikkeet{
+    display: flex;
+    flex-direction: row;
+    margin-top: 1rem;
+    max-width: 10rem;
+    gap: 1rem;
+}
+button{
+}
