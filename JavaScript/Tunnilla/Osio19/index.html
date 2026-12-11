@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="h1.js" defer></script>
+    <title>Ajastettu ilmoitus</title>
+    <style>
+      #palkki {
+        width: 50%;
+        background-color: white;
+        border: 1px black solid;
+        border-radius: 20px;
+      }
+      #edistyminen {
+        width: 100%;
+        height: 15px;
+        background-color: #4caf50;
+        text-align: center;
+        line-height: 30px;
+        color: white;
+      }
+    </style>
+  </head>
+  <body>
+    <button id="nayta">Näytä</button>
+    <button id="sulje">Sulje</button>
+    <article id="palkki">
+      <progress id="edistyminen">7.0s</progress>
+    </article>
+    <article id="tulos"></article>
+  </body>
+</html>

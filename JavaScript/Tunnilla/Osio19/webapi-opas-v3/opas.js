@@ -1,0 +1,2 @@
+document.addEventListener("click", async event => { const b=event.target.closest(".copycode"); if(!b)return; const field=b.closest(".codebox").querySelector(".rawcode"); try { await navigator.clipboard.writeText(field.value); b.textContent="Kopioitu"; } catch { field.hidden=false; field.select(); b.textContent="Kopioi valittu teksti käsin"; } });
+const search=document.querySelector("#search"); if(search)search.addEventListener("input",()=>{document.querySelectorAll(".entry").forEach(e=>e.hidden=!e.textContent.toLowerCase().includes(search.value.toLowerCase()));});
