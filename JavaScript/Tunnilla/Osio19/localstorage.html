@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="localstorage.css">
+    <script type="module" src="app.js" defer></script>
+    <title>Tallennus selaimen välimuistiin</title>
+</head>
+<body>
+    <form id="form">
+        <label for="enimi">Etunimi:</label>
+        <input type="text" id="enimi" name="enimi" value="Jyri" required>
+        <label for="snimi">Sukunimi:</label>
+        <input type="text" id="snimi" name="snimi" value="Lindroos" required>
+        <label for="email">Sähköposti:</label>
+        <input type="email" id="email" name="email" value="jyri.lindroos@keuda.fi" required>
+        <input type="submit" value="Lähetä" id="laheta" name="laheta">
+
+        
+    </form>
+    <article id="info"></article>
+</body>
+</html>

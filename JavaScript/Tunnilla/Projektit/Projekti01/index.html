@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="./js/script.js" defer></script>
+    <link rel="stylesheet" href="./css/style.css">
+    <title>Kirjautumislomake</title>
+</head>
+<body>
+    <section id="alue">
+        <h1>Kirjautumislomake</h1>
+        <form action="" id="lomake">
+            <label for="nimi">Nimi: </label>
+            <input type="text" name="nimi" id="nimi">
+            <label for="salasana">Salasana: </label>
+            <input type="password" name="salasana" id="salasana">
+            <p id="piiloteksti">Tätä tekstiä ei näytetä käyttäjälle</p>
+            <article id="kayttaja">
+                <label for="kayttaja">Millainen koneen käyttäjä olet?</label>
+                <p><input type="radio" name="kayttaja">Himopelaaja</p>
+                <p><input type="radio" name="kayttaja">Kaytan opiskeluun</p>
+                <p><input type="radio" name="kayttaja">En käytä konetta</p>
+            </article>
+            <label for="mielipide">Mitä mieltä olet sivuistani tähän asti?</label>
+            <p><input type="checkbox" name="mieli1">Todella hienot</p>
+            <p><input type="checkbox" name="mieli2">Ammattimaisesti tehdyt</p>
+            <p><input type="checkbox" name="mieli3">Ostan sinulta!</p>
+            <label for="lempi">Lempiaineeni koulussa</label>
+            <select name="lempi" id="lempi">
+                <option value=""></option>
+                <option value="ohjelmointi">Ohjelmointi</option>
+                <option value="tvt-perusteet">TVT-perusteet</option>
+                <option value="kielet">Kielet</option>
+                <option value="matemaattiset">Matemaattiset aineet</option>
+                <option value="yhteiskunta">Yhteiskunnalliset aineet</option>
+            </select>
+            <label for="kehitys">Kerro, miten kehittäisit sivujani</label>
+            <textarea name="palaute" cols="40" rows="5"></textarea>
+            <article id="painikkeet">
+
+                <button id="clear" type="button">Tyhjennä</button>
+                <button id="laheta" type="submit">Lähetä</button>
+            </article>
+        </form>
+    </section>
+</body>
+</html>

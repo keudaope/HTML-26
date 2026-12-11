@@ -29,17 +29,29 @@
 // }
 
 async function haeKayttajat() {
-  const response = await fetch("https://dummyjson.com/users");
+    const loader = document.querySelector("#loader");
+  loader.hidden = false;
+  try{
 
-  if (!response.ok) {
-    throw new Error(`HTTP ${response.status}`);
+    const response = await fetch("https://dummyjson.com/users");
+  
+    if (!response.ok) {
+      throw new Error(`HTTP ${response.status}`);
+    }
+  
+    const data = await response.json();
+    const users = data.users;
+    console.log(users);
+  
+    lisaaKayttajaListaan(users);
   }
-
-  const data = await response.json();
-  const users = data.users;
-  console.log(users);
-
-  lisaaKayttajaListaan(users);
+  catch(error)
+  {
+    console.log("Ups, tuli virhe", error);
+  }
+  finally{
+    loader.hidden = true;
+  }
 }
 function lisaaKayttajaListaan(users) {
   const kaikki = document.querySelector("#kaikki");
